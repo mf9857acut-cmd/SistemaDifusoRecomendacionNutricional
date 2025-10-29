@@ -1,2 +1,2 @@
 # SistemaDifusoRecomendacionNutricional
-Sistema difuso de recomendacion nutricional
+diseñar un sistema que según el peso, edad, IMC recomiende un tipo de dieta 
